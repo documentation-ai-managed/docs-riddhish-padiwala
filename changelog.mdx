@@ -1,0 +1,110 @@
+---
+title: Changelog
+description: Track the latest updates, new topics, and improvements to Galaxy Unlock.
+---
+
+## Overview
+
+Galaxy Unlock maintains a detailed changelog to keep you informed about new technical notes, platform enhancements, bug fixes, and upcoming features. Review recent releases below to see what's new in areas like Kubernetes orchestration, React performance optimization, and cloud architecture.
+
+<Callout kind="info">
+  Subscribe to our RSS feed or join the newsletter to receive changelog updates directly.
+</Callout>
+
+## Recent Releases
+
+<Update label="2024-10-15" description="v2.1.0" tags={["feature", "improvement"]}>
+## New Features
+
+- Added comprehensive Kubernetes notes covering Helm charts, StatefulSets, and Custom Resource Definitions (CRDs).
+- Introduced a new category: Frontend Frameworks, with in-depth guides on React 19 hooks and Next.js 15 App Router.
+
+## Improvements
+
+- Enhanced search functionality with fuzzy matching and syntax highlighting for code snippets.
+- Optimized documentation rendering for `<50ms` load times on modern browsers.
+
+## Bug Fixes
+
+- Fixed collapsible sections not expanding on mobile devices.
+- Resolved anchor link scrolling issues in dark mode.
+</Update>
+
+<Update label="2024-09-20" description="v2.0.0" tags={["feature", "breaking"]}>
+## New Features
+
+- Launched Cloud Computing category with AWS EKS, GCP GKE, and Azure AKS comparisons.
+- Integrated syntax highlighting for 20+ languages using Prism.js.
+
+## Breaking Changes
+
+- Updated internal routing from `/notes/:slug` to `/docs/:category/:slug` for better organization.
+
+## Bug Fixes
+
+- Corrected table rendering in older Safari versions.
+- Patched cross-site scripting (XSS) vulnerability in user-submitted comments.
+</Update>
+
+<Update label="2024-08-10" description="v1.2.0" tags={["bugfix", "improvement"]}>
+## Improvements
+
+- Added dark mode toggle with automatic system preference detection.
+- Improved accessibility with ARIA labels on all interactive elements.
+
+## Bug Fixes
+
+- Fixed broken image links in legacy Markdown notes.
+- Resolved performance regression in large documentation pages.
+</Update>
+
+## Version History Overview
+
+| Version | Date       | Key Changes                  | Tags             |
+|---------|------------|------------------------------|------------------|
+| v2.1.0  | 2024-10-15 | Kubernetes notes, search UX  | feature, improvement |
+| v2.0.0  | 2024-09-20 | Cloud category, breaking routes | feature, breaking |
+| v1.2.0  | 2024-08-10 | Dark mode, accessibility     | bugfix, improvement |
+
+<Columns cols={3}>
+  <Card title="Kubernetes Deep Dive" icon="database" href="/docs/kubernetes">
+    Explore advanced orchestration patterns.
+  </Card>
+  <Card title="React Hooks Guide" icon="code" href="/docs/react-hooks">
+    Master custom hooks and optimization.
+  </Card>
+  <Card title="Cloud Platforms" icon="cloud" href="/docs/cloud-computing">
+    Compare EKS, GKE, and AKS setups.
+  </Card>
+</Columns>
+
+## Stay Updated
+
+<Steps>
+  <Step title="Subscribe" icon="bell">
+    Enable notifications in your account settings.
+  </Step>
+  <Step title="RSS Feed" icon="rss">
+    Add `https://galaxyunlock.com/rss.xml` to your reader.
+  </Step>
+  <Step title="Newsletter" icon="mail">
+    Sign up at `/subscribe` for weekly digests.
+  </Step>
+</Steps>
+
+## Upcoming Features
+
+<Tabs>
+  <Tab title="Q4 2024" icon="calendar">
+    - AI-powered code explanation tool.
+    - Interactive Mermaid diagrams in notes.
+  </Tab>
+  <Tab title="Q1 2025" icon="rocket">
+    - Video tutorials for complex topics.
+    - Community-contributed notes with moderation.
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+  Have feedback? Open an issue on GitHub or suggest new topics via the feedback form.
+</Callout>

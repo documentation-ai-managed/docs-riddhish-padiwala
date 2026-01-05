@@ -1,0 +1,150 @@
+---
+title: Core Features and Use Cases
+description: Explore the main features of Galaxy Unlock and how they support in-depth technical learning and research.
+---
+
+## Overview
+
+Galaxy Unlock serves as your central hub for technical documentation and research. You access organized notes on topics like algorithms, cloud computing, and frontend frameworks. Features enable deep dives into complex subjects with practical examples and insights.
+
+<Callout kind="info">
+Galaxy Unlock structures content for quick reference and thorough study. Start by browsing topics to find relevant notes.
+</Callout>
+
+## Core Features
+
+Discover the foundational capabilities that power your learning journey.
+
+<Columns cols={3}>
+  <Card title="Organized Notes" icon="book-open" href="#organized-notes">
+    Find notes grouped by topic, from JavaScript patterns to machine learning basics.
+  </Card>
+  <Card title="Detailed Explanations" icon="lightbulb" href="#detailed-explanations">
+    Dive into step-by-step breakdowns with code and visuals.
+  </Card>
+  <Card title="Research Insights" icon="trending-up" href="#research-insights">
+    Access best practices and real-world applications curated from expert sources.
+  </Card>
+</Columns>
+
+## Organized Technical Notes
+
+Navigate topics effortlessly. You select from categories like "Web Development" or "Data Structures" to uncover structured content.
+
+Use search to filter notes. Each topic includes summaries, links to deep dives, and related resources.
+
+## Detailed Explanations with Examples
+
+Gain clarity through comprehensive guides. Examples demonstrate concepts in action.
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  // Example: Merge sorted arrays efficiently
+  function mergeSortedArrays(arr1, arr2) {
+    const merged = [];
+    let i = 0, j = 0;
+    while (i < arr1.length && j < arr2.length) {
+      if (arr1[i] < arr2[j]) {
+        merged.push(arr1[i++]);
+      } else {
+        merged.push(arr2[j++]);
+      }
+    }
+    return merged.concat(arr1.slice(i)).concat(arr2.slice(j));
+  }
+  console.log(mergeSortedArrays([1,3,5], [2,4,6])); // [1,2,3,4,5,6]
+  ```
+  ```python
+  # Example: Merge sorted arrays efficiently
+  def merge_sorted_arrays(arr1, arr2):
+      merged = []
+      i, j = 0, 0
+      while i < len(arr1) and j < len(arr2):
+          if arr1[i] < arr2[j]:
+              merged.append(arr1[i])
+              i += 1
+          else:
+              merged.append(arr2[j])
+              j += 1
+      merged.extend(arr1[i:])
+      merged.extend(arr2[j:])
+      return merged
+
+  print(merge_sorted_arrays([1,3,5], [2,4,6]))  # [1,2,3,4,5,6]
+  ```
+</CodeGroup>
+
+## Research Insights and Best Practices
+
+Unlock curated knowledge. You benefit from insights on optimization techniques and common pitfalls.
+
+<Expandable title="Advanced Best Practices" default-open="false">
+
+Follow these tips for effective research:
+
+- Cross-reference multiple sources.
+- Test examples in your environment.
+- Contribute notes via feedback forms.
+
+</Expandable>
+
+<Callout kind="tip">
+Prioritize examples with time complexity noted, like `O(n)` for merges.
+</Callout>
+
+## Use Cases
+
+Apply Galaxy Unlock across scenarios.
+
+<Tabs>
+  <Tab title="Developers" icon="code">
+    <Steps>
+      <Step title="Prototype Quickly" icon="zap">
+        Browse notes on React hooks.
+
+        ```jsx
+        import { useState, useEffect } from 'react';
+        function DataFetcher({ url }) {
+          const [data, setData] = useState(null);
+          useEffect(() => {
+            fetch(url).then(res => res.json()).then(setData);
+          }, [url]);
+          return <div>{JSON.stringify(data)}</div>;
+        }
+        ```
+      </Step>
+      <Step title="Debug Issues">
+        Search for error patterns and solutions.
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="Researchers" icon="search">
+    Analyze trends in cloud architectures.
+
+    Use notes on AWS Lambda for serverless research.
+
+    ```mermaid
+    graph TD
+        A[Researcher] --> B[Galaxy Unlock]
+        B --> C[Notes: AWS Lambda]
+        C --> D[Best Practices]
+        D --> E[Apply Insights]
+    ```
+  </Tab>
+</Tabs>
+
+## Interactive Elements
+
+Engage with diagrams and snippets. Visualize flows like API request cycles.
+
+```mermaid
+sequenceDiagram
+    participant U as User
+    participant G as Galaxy Unlock
+    U->>G: Search Topic
+    G->>G: Retrieve Notes
+    G->>U: Display Content
+    U->>G: Explore Examples
+```
+
+These elements enhance understanding. You interact with code and flows directly in docs.

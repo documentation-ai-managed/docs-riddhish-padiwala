@@ -1,0 +1,137 @@
+---
+title: Getting Started with Galaxy Unlock
+description: Learn the basics of navigating and accessing content on Galaxy Unlock to begin your technical research journey.
+---
+
+## Overview
+
+Galaxy Unlock provides comprehensive technical notes, research articles, and insights on topics like software development, system architecture, and emerging technologies. Follow these steps to get started quickly and dive into your research.
+
+<Callout kind="info">
+Before proceeding, ensure you have a modern web browser like Chrome, Firefox, or Safari. No installation required—access everything directly in your browser.
+</Callout>
+
+## Sign Up and Log In
+
+Create your account to unlock full access to notes, bookmarks, and personalized recommendations.
+
+<Steps>
+  <Step title="Visit the Site" icon="globe">
+    Navigate to the Galaxy Unlock homepage at `https://galaxyunlock.com`.
+  </Step>
+  <Step title="Register" icon="user-plus">
+    Click the **Sign Up** button in the top-right corner. Fill in your email, create a password, and verify your account via email.
+  </Step>
+  <Step title="Log In" icon="log-in">
+    Return to the homepage and click **Log In**. Enter your credentials to access your dashboard.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+If registration is not required for basic browsing, you can skip to the next section. Full features like bookmarking need an account.
+</Callout>
+
+## Browse Categories and Topics
+
+Explore organized categories such as "Web Development", "DevOps", and "AI/ML".
+
+<Tabs>
+  <Tab title="Desktop" icon="monitor">
+    Use the left sidebar to expand categories. Click a topic like "React Hooks" to view subtopics and previews.
+    
+    ```
+    Example category path:
+    Web Development > Frontend > React > Hooks
+    ```
+  </Tab>
+  <Tab title="Mobile" icon="smartphone">
+    Tap the hamburger menu (☰) in the top-left. Swipe through categories or use the category chips at the top.
+    
+    Pinch to zoom on article previews for quick reading.
+  </Tab>
+</Tabs>
+
+## Search for Content
+
+Quickly find specific notes using the global search bar.
+
+<Steps>
+  <Step title="Basic Search" icon="search">
+    Enter keywords like "Kubernetes deployment" in the top search bar and press Enter.
+  </Step>
+  <Step title="Advanced Filters" icon="filter">
+    After searching, use filters for category, date, or popularity on the results page.
+  </Step>
+</Steps>
+
+Here are example search queries:
+
+<CodeGroup tabs="Basic,Advanced">
+  ```text
+  docker compose
+  ```
+  ```text
+  site:galaxyunlock.com kubernetes "persistent volume" after:2024-01-01
+  ```
+</CodeGroup>
+
+## Access Notes and Articles
+
+Once you find content, dive deep into detailed explanations.
+
+<Steps>
+  <Step title="Open Article" icon="book-open">
+    Click any article title or **Read More** button to load the full note.
+  </Step>
+  <Step title="Navigate Content" icon="arrow-right">
+    Use the table of contents sidebar for jumping between sections. Copy code snippets directly.
+  </Step>
+  <Step title="Related Resources" icon="link">
+    Scroll to the bottom for linked articles and external references.
+  </Step>
+</Steps>
+
+## Bookmark Favorite Resources
+
+Save articles for later review.
+
+<Steps>
+  <Step title="Add Bookmark" icon="bookmark">
+    While viewing an article, click the bookmark icon (⭐) next to the title.
+  </Step>
+  <Step title="Manage Bookmarks" icon="list">
+    Access your bookmarks from the user menu (top-right avatar). Organize into folders or export as JSON.
+  </Step>
+</Steps>
+
+```javascript
+// Example: Export bookmarks via browser console (advanced users)
+const bookmarks = await fetch('/api/bookmarks/export');
+console.log(await bookmarks.json());
+```
+
+## Next Steps
+
+<Columns cols={3}>
+  <Card title="Deep Dive Topics" icon="book" href="/categories">
+    Explore advanced categories like cloud architecture and security.
+  </Card>
+  <Card title="Community Contributions" icon="users" href="/contribute">
+    Learn how to submit your own research notes.
+  </Card>
+  <Card title="API Access" icon="code" href="/api">
+    Integrate Galaxy Unlock content into your tools.
+  </Card>
+</Columns>
+
+```mermaid
+graph LR
+    A[Start Here] --> B[Sign Up/Log In]
+    B --> C[Browse/Search]
+    C --> D[Read & Bookmark]
+    D --> E[Next: Advanced Topics]
+```
+
+<Callout kind="success">
+You're now ready to unlock technical insights! Check your bookmarks regularly for personalized feeds.
+</Callout>

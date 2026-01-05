@@ -1,0 +1,166 @@
+---
+title: Frequently Asked Questions
+description: Find answers to common questions about using Galaxy Unlock and its technical content.
+---
+
+## Contributing to Galaxy Unlock
+
+Galaxy Unlock welcomes contributions from the community to enhance its technical notes and research hub. Use the following expandable sections for detailed guidance.
+
+<ExpandableGroup>
+
+<Expandable title="How do I contribute new notes?" default-open="true">
+
+Follow these steps to submit high-quality technical notes:
+
+<Steps>
+  <Step title="Fork the Repository" icon="git-fork">
+    Visit the [Galaxy Unlock GitHub repository](https://github.com/example/galaxy-unlock) and fork it to your account.
+  </Step>
+  <Step title="Create a Branch" icon="git-branch">
+    Create a new branch for your contribution:
+    
+````bash
+git checkout -b feature/new-android-notes
+````
+  </Step>
+  <Step title="Add Your Content" icon="edit-3">
+    Create or update MDX files in the appropriate directory, such as `docs/android/`. Ensure content follows the style guide.
+  </Step>
+  <Step title="Submit Pull Request" icon="git-pull-request">
+    Push your changes and open a pull request with a clear description.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+Review existing notes before adding duplicates to maintain quality.
+</Callout>
+
+  </Expandable>
+
+<Expandable title="What file formats should I use for contributions?">
+
+Use MDX for documentation pages. Structure your notes with H2 headings, code blocks, and components like `<Steps>` for tutorials.
+
+Example structure for a new note:
+
+````mdx
+## Android Permissions Guide
+
+Content here with code examples.
+````
+
+Include realistic examples, such as Android `Manifest.xml` configurations.
+
+</Expandable>
+
+</ExpandableGroup>
+
+## Content Management
+
+Manage updates and corrections efficiently to keep information accurate.
+
+<ExpandableGroup>
+
+<Expandable title="How do I update or correct existing information?" default-open="true">
+
+1. Locate the file in the repository.
+2. Edit directly or open an issue first for discussion.
+3. Use clear commit messages like `fix: correct React Native bridge example`.
+
+<Callout kind="alert">
+Always reference the original source or research when correcting facts.
+</Callout>
+
+For bulk updates, use GitHub's editing interface:
+
+````bash
+git clone https://github.com/example/galaxy-unlock.git
+git add docs/path/to/file.mdx
+git commit -m "Update iOS deployment guide"
+git push origin main
+````
+
+</Expandable>
+
+<Expandable title="How can I request content on a specific topic?">
+
+Open a GitHub issue in the repository. Label it `enhancement` and provide details like topic, references, and why it fits Galaxy Unlock.
+
+</Expandable>
+
+</ExpandableGroup>
+
+## Accessing Advanced Topics and Troubleshooting
+
+<Columns cols={2}>
+
+<Card title="Advanced Topics" icon="book-open" href="#advanced-access">
+Discover in-depth research notes.
+</Card>
+
+<Card title="Troubleshooting" icon="bug" href="#troubleshooting">
+Resolve common site issues quickly.
+</Card>
+
+</Columns>
+
+<ExpandableGroup>
+
+<Expandable title="How do I access advanced technical topics?" id="advanced-access" default-open="true">
+
+Advanced topics reside in dedicated directories like `docs/advanced/` or under specific tags. Use the search function or navigation sidebar.
+
+For example, quantum computing notes are at `/advanced/quantum-computing`.
+
+<Callout kind="info">
+Subscribe to the newsletter for updates on new advanced content.
+</Callout>
+
+</Expandable>
+
+<Expandable title="What should I do for site issues like slow loading?">
+
+<Tabs>
+  <Tab title="Browser Cache" icon="refresh-cw">
+    Clear your browser cache and cookies:
+    
+````bash
+# Chrome DevTools: Application > Clear storage
+````
+  </Tab>
+  <Tab title="Network" icon="globe">
+    Check your connection or use incognito mode. Disable extensions if needed.
+  </Tab>
+  <Tab title="CDN Issues" icon="cloud-off">
+    Wait 5-10 minutes for propagation, or report via GitHub issues.
+  </Tab>
+</Tabs>
+
+</Expandable>
+
+<Expandable title="How do I contact hub administrators?" id="troubleshooting">
+
+Reach out via:
+
+- GitHub Issues: For bugs or suggestions
+- Email: admin@galaxyunlock.com (include details and screenshots)
+- Discussions: Join the GitHub Discussions tab
+
+<Callout kind="success">
+Expect a response within 48 hours for valid inquiries.
+</Callout>
+
+</Expandable>
+
+</ExpandableGroup>
+
+## Quick Next Steps
+
+<Card title="Start Contributing" icon="edit-3" href="https://github.com/example/galaxy-unlock">
+Fork the repo and add your first note today.
+</Card>
+
+<Card title="Browse All Topics" icon="search" href="/introduction">
+Explore the full Galaxy Unlock library.
+</Card>
